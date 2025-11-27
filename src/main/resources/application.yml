@@ -1,0 +1,16 @@
+spring:
+  mongodb:
+    username: istad
+    database: mongodb-itp
+    password: qwerqwer
+    host: localhost
+    authentication-database: admin
+    port: 27168
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework.data.mongodb.core.ReactiveMongoTemplate: DEBUG
+    reactor.core.publisher: DEBUG
